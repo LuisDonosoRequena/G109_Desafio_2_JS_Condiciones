@@ -1,0 +1,254 @@
+
+
+body {
+  display: flex;
+  flex-flow: column nowrap;
+  margin:100px;
+  padding: 0%;
+  background-color: rgb(121, 116, 116);
+  color: white;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+    .box-header {
+      margin-top: 35px ; color: rgba(36, 34, 34, 0.671);
+    }
+
+
+    .box-row {
+      margin-top: 35px ; color: rgba(36, 34, 34, 0.671);
+    }
+
+    .box-Principal {
+        margin: 0px;
+        padding: 0px;
+        background-color: hsla(226, 44%, 69%, 0.61);
+        /* rgba(20, 240, 20, 0.89); */
+        margin-bottom: 10px;
+         box-shadow: 0px 2px 2px 0px rgba(0, 0, 0, 0.75);
+        border-radius: 0 70px 0 70px;
+    }
+
+
+    .container{
+      background-color: rgb(121, 116, 116);
+      
+      /* #eeecec; */
+      padding-bottom: 0.5em;
+      padding-top: 0.5em;
+      justify-content: center;
+      align-items: center;
+      gap: 0.5em;
+      display: flex;
+      align-content: center;
+      align-items: center;
+    
+      width: 100%;
+ 
+    }
+
+
+    .container_opciones{
+      background-color:#eeecec;
+      padding-bottom: 0.5em;
+      padding-top: 0.5em;
+      justify-content: center;
+      align-items: center;
+      gap: 0.5em;
+      display: flex;
+      align-content: center;
+      align-items: center;
+      width: 100%;
+      text-decoration: none;
+
+      margin-top: 25px ; color: rgba(36, 34, 34, 0.671);
+    }
+
+
+    .container_opciones h5{
+      text-decoration: none;
+    
+    }
+
+.container_opciones p a{
+  text-decoration: none;
+
+}
+
+    #box-general {
+        width: 1200px;
+        margin: 20px auto;
+        background-color: whitesmoke;
+        box-shadow: 0px 8px 25px 0px rgba(0, 0, 0, 0.75);
+        border-radius: 0 70px 0 70px;
+        border-left: 10px solid rgb(71, 71, 219);
+        /* rgba(20, 240, 20, 0.89); */
+        border-right: 1px solid rgba(0, 0, 0, 0.733);
+    }
+    ul{
+        list-style-type: circle;
+    }
+    a {
+    color: black;
+    }
+    h5 {
+        color: rgba(11, 28, 185, 0.705);
+  
+        border-bottom: solid 1px rgba(168, 161, 161, 0.651);
+    };
+
+
+/***************************************************
+/******************* Ejercicio 3 *******************
+/***************************************************
+
+
+.containerimg{
+  background-color: #eeecec; 
+  padding-bottom: 0.5em;
+  padding-top: 0.5em;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5em;
+  display: flex;
+  align-content: center;
+  align-items: center;
+  width: 100%;
+
+}
+ .img imagen{
+  width: 350px;
+  height: 350px;
+  /* border-radius: 50%; */
+  /* justify-content: center; */
+  /* align-items: center; */
+/* }  */
+
+/* .cambiaborsde { */
+  /* border:solid 5px   red; */
+/* } */
+
+
+container img.cambiadeborde {
+  border:solid 5px   red;
+}
+.H1{
+  padding: 2px;
+  margin: 2px;
+}
+
+#desafios{
+  justify-content: center;
+  align-items: center;
+}
+
+
+/* Ejercicio 2 */
+
+  .submit-btn{
+    border-radius: 40px;
+    height: px;
+    padding-inline: 40px;
+    background-color: black;
+    color: white;
+    border: 1px solid white;
+    transition: background-color 0.3s ease;
+  }
+
+
+/* **************************************************** */
+/* 
+let numero_img1 = document.getElementById("numero-img1");
+let numero_img2 = document.getElementById("numero-img2");
+let numero_img3 = document.getElementById("numero-img3");
+let submit_button = document.getElementById("submit-btn")
+
+let mensaje = document.getElementById("mensaje_stickers");
+
+submit_button.addEventListener("click",() => {
+
+
+    let numimg1=numero_img1.value
+    let numimg2=numero_img2.value
+    let numimg3=numero_img3.value
+    let totalstickers = Number(numimg1) + Number(numimg2) + Number(numimg3)
+
+ console.log(numimg1);
+ console.log(numimg2);
+ console.log(numimg3);
+ console.log(totalstickers);
+ if (totalstickers > 10 ){
+
+ //   alert("Llevas demasiados stickers");
+
+    mensaje.textContent = "Llevas demasiados stickers"
+   }
+    else{
+  mensaje.textContent = "Llevas " + totalstickers +" stickers"
+
+   //   alert("Llevas " + totalstickers +" stickers")  ;
+     }
+    
+ 
+
+  
+
+})
+
+}
+*/
+
+/* Ejercicio 3 */
+
+
+.p_link{
+
+ color: green;
+
+}
+
+#Ing_Pass p{
+  color: black
+}
+
+#Ing_Pass{
+
+display: flex;
+flex-flow: row ;
+
+  border:solid 5px  ;
+  background-color:    #eeecec;
+  padding-bottom: 0.5em;
+  padding-top: 0.5em;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5em;
+  display: flex;
+
+  align-content: center;
+  align-items: center;
+
+  width: 100%;
+
+}
+
+
+.numero_pass{
+
+  border:solid 5px  ; 
+  width: 30px ;
+
+
+}
+.btn_ing_pass{
+border-radius: 40px;
+height: 100px;
+padding-inline: 40px;
+background-color: black;
+color: white;
+border: 1px solid white;
+transition: background-color 0.3s ease;
+
+}
